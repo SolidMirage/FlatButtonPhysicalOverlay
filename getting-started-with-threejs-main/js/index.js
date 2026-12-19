@@ -46,8 +46,8 @@ const light = new THREE.AmbientLight(0xaaaaaa);
 scene.add(light);
 
 // addRadialSpring();
-// addSingleRectSpring();
-addColumnRectSpring();
+addSingleRectSpring();
+// addColumnRectSpring();
 
 const axesHelper = new THREE.AxesHelper( 5 );
 scene.add( axesHelper );
@@ -79,9 +79,9 @@ function addColumnRectSpring(){
     // (10.7, 8.5), (10.7, 24.9), (10.7, 41.8), (10.7, 58.6)
     let points = [];
     points.push(new THREE.Vector3(10.7, 8.5, 0));
-    points.push(new THREE.Vector3(10.7, 24.9, 0));
-    points.push(new THREE.Vector3(10.7, 41.8, 0));
-    points.push(new THREE.Vector3(10.7, 58.6, 0));
+    // points.push(new THREE.Vector3(10.7, 24.9, 0));
+    // points.push(new THREE.Vector3(10.7, 41.8, 0));
+    // points.push(new THREE.Vector3(10.7, 58.6, 0));
 
     // create a large rectangle that will go 3 borderWidths past
     // the minX and maxX and minY and maxY of the points where the 
@@ -192,8 +192,8 @@ function addSingleRectSpring(){
         beamGap:1.5,
         thickness: 0.5,
         overlap: 0.1,
-        borderWidth: .6,
-        borderThickness: 3
+        borderWidth: 1.5,
+        borderThickness: .5
     };
     let rectSpringButton = createRectangleSpringButton(rectParams);
     let boundingBox = new THREE.Box3().setFromObject(rectSpringButton);
